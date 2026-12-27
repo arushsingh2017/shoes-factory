@@ -48,7 +48,7 @@ export default function Footer() {
               and manufacturers.
             </p>
 
-            <div className="flex gap-3 mt-7">
+            {/* <div className="flex gap-3 mt-7">
               {[].map(
                 (Icon, index) => (
                   <a
@@ -63,7 +63,7 @@ export default function Footer() {
                   </a>
                 )
               )}
-            </div>
+            </div> */}
           </div>
 
           {/* Quick Links */}
@@ -162,14 +162,14 @@ export default function Footer() {
             © {new Date().getFullYear()} PM Footwear. All Rights Reserved.
           </p>
 
-          <div className="flex gap-6 text-xs text-white/90">
+          {/* <div className="flex gap-6 text-xs text-white/90">
             <a href="#" className="hover:text-yellow-500">
               Privacy Policy
             </a>
             <a href="#" className="hover:text-yellow-500">
               Terms & Conditions
             </a>
-          </div>
+          </div> */}
 
           <p className="text-white/90 text-xs">
             Designed for Manufacturing Excellence.

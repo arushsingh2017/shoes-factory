@@ -78,7 +78,7 @@ export default function Whychoose() {
             <div className="flex flex-col gap-2">
 
               {features.map((item) => {
-                const Icon = item.icon;
+                // const Icon = item.icon;
 
                 return (
                   <div

@@ -8,7 +8,6 @@ import {
   MapPin,
   PackageCheck,
   Scissors,
-  Shirt,
   Workflow,
 } from "lucide-react";
 

@@ -1,12 +1,12 @@
-import logo from "./logo.svg";
+// import logo from "./logo.svg";
 import "./App.css";
 import Header from "./component/Header";
 import Footer from "./component/Footer";
-import HeroSection from "./component/HeroSection";
-import ShoseCategories from "./component/ShoseCategories";
-import Whychoose from "./component/Whychoose";
-import CallToAction from "./component/CallToAction";
-import Gallary from "./component/Gallary";
+// import HeroSection from "./component/HeroSection";
+// import ShoseCategories from "./component/ShoseCategories";
+// import Whychoose from "./component/Whychoose";
+// import CallToAction from "./component/CallToAction";
+// import Gallary from "./component/Gallary";
 import { Routes, Route } from "react-router-dom";
 
 import Product from "./pages/Product";
